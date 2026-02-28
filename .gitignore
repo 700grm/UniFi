@@ -1,0 +1,2 @@
+# Ignore the unifi_export directory, which contains generated JSON files
+unifi_export/
